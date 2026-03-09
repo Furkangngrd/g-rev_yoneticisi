@@ -1,1 +1,1 @@
-# g-rev_yoneticisi
+# gorev_yoneticisi
