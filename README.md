@@ -1,0 +1,1 @@
+# g-rev_yoneticisi
